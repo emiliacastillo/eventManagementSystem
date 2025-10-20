@@ -1,0 +1,33 @@
+{
+  "name": "challenge-backend",
+  "version": "1.0.0",
+  "main": "services/index.js",
+  "author": "",
+  "license": "ISC",
+  "description": "Event Management System (Fastify + Node.js) with improved performance and resilience",
+  "type": "module",
+  "dependencies": {
+    "fastify": "^4.28.0",
+    "msw": "^2.7.3",
+    "@fastify/swagger": "^8.15.0",
+    "@fastify/swagger-ui": "^3.0.0",
+    "redis": "^4.7.0",    
+    "dotenv": "^16.4.5",
+    "ioredis-mock": "^8.8.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint . --ext .js",
+    "start": "node services",
+    "dev": "node services"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0",
+    "eslint": "^9.10.0",
+    "@eslint/js": "^9.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
